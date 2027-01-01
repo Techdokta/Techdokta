@@ -1,14 +1,12 @@
-# Asibonge Sanele Mlotshwa
+# Asibonge Mlotshwa
 
-**BE Mechatronic Engineering** |
+**Founder & Director, [ASi Imperium](https://www.asitechnologies.co.za)**
 
-" Philosophy ~ Innovation driven by a dire need and desire for the highest effect solutions that can sustain and drive human-kind forward! "
+I work across mechatronic engineering, automation and cybersecurity. I design and integrate business systems, from the access rules that govern an order to the checks that confirm delivery.
 
----
+### What I build
 
-### What I Build
-
-**Business integrated automation and Saas products and service provider** - CTO of ASi Technologies a modern-day IT and Software Firm working in the most discreet, zero-trust and optimized work processess to deliver work of the highest quality [ASi Technologies, Contacts: +27 75 347 3367, Email: info@asitechnologies.co.za] .
+**Systems integration** — Ordering platforms, logistics integrations and automated workflows with clear handover and acceptance tests.
 
 **OT/ICS Cybersecurity** — Protecting operational technology systems (SCADA, PLCs, industrial control systems) in energy, water, and manufacturing environments across Southern Africa.
 
@@ -42,21 +40,17 @@ Engineering: MATLAB/Simulink | Python | MQL5 | Ladder Logic
 
 ---
 
-### Currently
+### Engineering background
 
-- Director and CTO of ASi Technologies
-- Mechatronics Engineering Graduate
-- 2X SIEMENS Certified
-- Stellenbosch University 2021 BEng Mechatronic Engineering
-- Tshwane University Of Technology 2022-2025 BEngTech Mechatronic Engineering
-- Completing Honours in Mechatronics Engineering
-- Participant in **SANCS26** — Southern Africa-Netherlands Cyber Security School
-- Pursuing **AZ-500** Azure Security Engineer Associate
-- Pursuing **Google CyberSecurity Analyst proffesional certificate**
+- Founder and Director of ASi Imperium
+- BEngTech in Mechatronic Engineering, Tshwane University of Technology (April 2026)
+- Postgraduate studies at TUT — BEngTech Hons in Mechatronic Engineering
+- Certificate of Competence in Cyber Security, Cape Peninsula University of Technology
+- Siemens Certified Mechatronic Systems Assistant, Level 1
 - Building open-source web-based applications and security tools for African infrastructure
 - Former Vice Chairperson, SAIMechE Student Chapter, 2025
 - CSIR National Cyber Threat Challenge (SA-CTEX Lead Dev)
-- MobiDokta lead Technical specialist (TechDokta)
+- Engineering and quality assurance at TechDokta
   
 
 ---
