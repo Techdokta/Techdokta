@@ -40,19 +40,17 @@ Engineering: MATLAB/Simulink | Python | MQL5 | Ladder Logic
 
 ---
 
-### Currently
+### Engineering background
 
 - Founder and Director of ASi Imperium
 - BEngTech in Mechatronic Engineering, Tshwane University of Technology (April 2026)
 - Postgraduate studies at TUT — BEngTech Hons in Mechatronic Engineering
 - Certificate of Competence in Cyber Security, Cape Peninsula University of Technology
 - Siemens Certified Mechatronic Systems Assistant, Level 1
-- Pursuing **AZ-500** Azure Security Engineer Associate
-- Pursuing **Google CyberSecurity Analyst proffesional certificate**
 - Building open-source web-based applications and security tools for African infrastructure
 - Former Vice Chairperson, SAIMechE Student Chapter, 2025
 - CSIR National Cyber Threat Challenge (SA-CTEX Lead Dev)
-- MobiDokta lead Technical specialist (TechDokta)
+- Engineering and quality assurance at TechDokta
   
 
 ---
